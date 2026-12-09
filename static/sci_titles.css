@@ -1,0 +1,3 @@
+/* Keep sub/superscripts from stretching title rows */
+.flux .item.title sub, .flux .item.title sup,
+.content .title sub, .content .title sup { line-height: 0; }

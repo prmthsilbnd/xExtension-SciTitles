@@ -1,0 +1,8 @@
+{
+	"name": "Sci Titles",
+	"author": "prmthsilbnd",
+	"description": "Renders sub/sup/em/strong, MathML and bond glyphs in article titles (e.g. ScienceDirect) instead of showing them as literal markup",
+	"version": "1.1.0",
+	"entrypoint": "SciTitles",
+	"type": "user"
+}
